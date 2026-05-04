@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Swagsteps - Bold streetwear sneakers for the new generation. Step into swag with trending sneakers, limited editions, and urban footwear.">
+  <title>Swagsteps — Step Into Swag</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div id="preloader">
+    <div class="loader-text">SWAGSTEPS</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- ===== PARTICLES ===== -->
+  <canvas id="particles"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">SWAG<span>STEPS</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#trending">Trending</a></li>
+      <li><a href="#new-arrivals">New Arrivals</a></li>
+      <li><a href="#categories">Categories</a></li>
+      <li><a href="#featured">Featured</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:20px;">
+      <div class="nav-cart" id="navCart">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-count">0</span>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="hero-tag">New Collection 2026</p>
+        <h1 class="hero-title">STEP INTO <span class="highlight">SWAG</span></h1>
+        <p class="hero-desc">Unleash your inner street king. Swagsteps brings you the boldest, most fire sneakers designed for those who own every step they take.</p>
+        <div class="hero-btns">
+          <a href="#trending" class="btn btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+          <a href="#categories" class="btn btn-outline">Explore <i class="fas fa-compass"></i></a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-glow"></div>
+        <img src="images/sneaker-hero.png" alt="Swagsteps Hero Sneaker">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRENDING SNEAKERS ===== -->
+  <section id="trending">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">🔥 Hot Right Now</p>
+        <h2 class="section-title">TRENDING <span class="hl">SNEAKERS</span></h2>
+        <p class="section-desc">The most wanted kicks on the streets right now. Don't sleep on these drops.</p>
+      </div>
+      <div class="slider-wrapper reveal">
+        <button class="slider-btn prev" aria-label="Previous"><i class="fas fa-chevron-left"></i></button>
+        <div class="slider-track">
+          <!-- Trending Card 1 -->
+          <div class="product-card">
+            <div class="product-img">
+              <span class="product-badge">Hot</span>
+              <img src="images/sneaker-hero.png" alt="Neon Phantom X1">
+              <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Neon Phantom X1</h3>
+              <p class="product-cat">Streetwear</p>
+              <div class="product-bottom">
+                <span class="product-price">₹4,999 <span class="old">₹6,999</span></span>
+                <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+              </div>
+              <button class="add-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          <!-- Trending Card 2 -->
+          <div class="product-card">
+            <div class="product-img">
+              <span class="product-badge new">New</span>
+              <img src="images/sneaker-blue.png" alt="Frost Wave Pro">
+              <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Frost Wave Pro</h3>
+              <p class="product-cat">Casual</p>
+              <div class="product-bottom">
+                <span class="product-price">₹5,499</span>
+                <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              </div>
+              <button class="add-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          <!-- Trending Card 3 -->
+          <div class="product-card">
+            <div class="product-img">
+              <span class="product-badge">Hot</span>
+              <img src="images/sneaker-red.png" alt="Blaze Runner V2">
+              <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Blaze Runner V2</h3>
+              <p class="product-cat">Sports</p>
+              <div class="product-bottom">
+                <span class="product-price">₹6,299 <span class="old">₹8,499</span></span>
+                <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+              </div>
+              <button class="add-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          <!-- Trending Card 4 -->
+          <div class="product-card">
+            <div class="product-img">
+              <span class="product-badge limited">Limited</span>
+              <img src="images/sneaker-gold.png" alt="Royal Drip Gold">
+              <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Royal Drip Gold</h3>
+              <p class="product-cat">Limited Edition</p>
+              <div class="product-bottom">
+                <span class="product-price">₹9,999</span>
+                <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              </div>
+              <button class="add-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+          <!-- Trending Card 5 -->
+          <div class="product-card">
+            <div class="product-img">
+              <span class="product-badge new">New</span>
+              <img src="images/sneaker-white.png" alt="Cloud Nine Elite">
+              <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+            </div>
+            <div class="product-info">
+              <h3 class="product-name">Cloud Nine Elite</h3>
+              <p class="product-cat">Casual</p>
+              <div class="product-bottom">
+                <span class="product-price">₹3,999 <span class="old">₹5,499</span></span>
+                <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+              </div>
+              <button class="add-cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+        <button class="slider-btn next" aria-label="Next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEW ARRIVALS ===== -->
+  <section id="new-arrivals">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">✨ Just Dropped</p>
+        <h2 class="section-title">NEW <span class="hl">ARRIVALS</span></h2>
+        <p class="section-desc">Fresh off the line. Be the first to flex these brand-new kicks.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card reveal">
+          <div class="product-img">
+            <span class="product-badge new">New</span>
+            <img src="images/sneaker-blue.png" alt="Arctic Surge">
+            <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Arctic Surge</h3>
+            <p class="product-cat">Streetwear</p>
+            <div class="product-bottom">
+              <span class="product-price">₹5,799</span>
+              <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+            <button class="add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card reveal">
+          <div class="product-img">
+            <span class="product-badge new">New</span>
+            <img src="images/sneaker-red.png" alt="Inferno Max">
+            <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Inferno Max</h3>
+            <p class="product-cat">Sports</p>
+            <div class="product-bottom">
+              <span class="product-price">₹7,299</span>
+              <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i></div>
+            </div>
+            <button class="add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card reveal">
+          <div class="product-img">
+            <span class="product-badge new">New</span>
+            <img src="images/sneaker-white.png" alt="Minimal Ghost">
+            <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">Minimal Ghost</h3>
+            <p class="product-cat">Casual</p>
+            <div class="product-bottom">
+              <span class="product-price">₹4,499</span>
+              <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+            </div>
+            <button class="add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+        <div class="product-card reveal">
+          <div class="product-img">
+            <span class="product-badge new">New</span>
+            <img src="images/sneaker-gold.png" alt="King Midas Hi">
+            <div class="product-overlay"><button class="overlay-btn">Quick Add</button></div>
+          </div>
+          <div class="product-info">
+            <h3 class="product-name">King Midas Hi</h3>
+            <p class="product-cat">Limited Edition</p>
+            <div class="product-bottom">
+              <span class="product-price">₹11,999</span>
+              <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+            <button class="add-cart-btn">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section id="categories">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">🏷️ Browse By Style</p>
+        <h2 class="section-title">SHOP BY <span class="hl">CATEGORY</span></h2>
+        <p class="section-desc">Find your vibe. From court-ready kicks to street-certified drip.</p>
+      </div>
+      <div class="categories-grid">
+        <div class="category-card reveal">
+          <img src="images/sneaker-red.png" alt="Sports">
+          <div class="category-overlay">
+            <h3 class="category-name">Sports</h3>
+            <p class="category-count">24 Products</p>
+          </div>
+        </div>
+        <div class="category-card reveal">
+          <img src="images/sneaker-white.png" alt="Casual">
+          <div class="category-overlay">
+            <h3 class="category-name">Casual</h3>
+            <p class="category-count">32 Products</p>
+          </div>
+        </div>
+        <div class="category-card reveal">
+          <img src="images/sneaker-hero.png" alt="Streetwear">
+          <div class="category-overlay">
+            <h3 class="category-name">Streetwear</h3>
+            <p class="category-count">18 Products</p>
+          </div>
+        </div>
+        <div class="category-card reveal">
+          <img src="images/sneaker-gold.png" alt="Limited Edition">
+          <div class="category-overlay">
+            <h3 class="category-name">Limited Edition</h3>
+            <p class="category-count">8 Products</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED PRODUCT ===== -->
+  <section id="featured">
+    <div class="container">
+      <div class="featured-banner reveal">
+        <div class="featured-text">
+          <p class="label">⚡ Featured Drop</p>
+          <h2>NEON PHANTOM <span style="color:var(--neon);">X1 PRO</span></h2>
+          <p>The ultimate street legend. Hand-crafted with premium materials, neon-reactive soles, and next-gen cushioning. Limited stock — grab yours before they vanish.</p>
+          <a href="#trending" class="btn btn-primary" style="margin-top:10px;">Cop Now <i class="fas fa-bolt"></i></a>
+        </div>
+        <div class="featured-img">
+          <img src="images/sneaker-hero.png" alt="Featured Sneaker">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">💎 Our Story</p>
+        <h2 class="section-title">ABOUT <span class="hl">SWAGSTEPS</span></h2>
+      </div>
+      <div class="about-content">
+        <div class="about-img reveal-left">
+          <img src="images/sneaker-blue.png" alt="About Swagsteps">
+        </div>
+        <div class="about-text reveal-right">
+          <h3>Born on the <span class="hl">Streets</span></h3>
+          <p>Swagsteps was founded with one mission — to give India's youth the boldest, freshest, and most fire footwear the streets have ever seen.</p>
+          <p>We don't follow trends. We create them. Every pair is designed for those who walk with confidence, stand with attitude, and own every single step.</p>
+          <div class="stats-row">
+            <div class="stat">
+              <div class="stat-num" data-target="50" data-suffix="K+">0</div>
+              <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" data-target="200" data-suffix="+">0</div>
+              <div class="stat-label">Sneaker Designs</div>
+            </div>
+            <div class="stat">
+              <div class="stat-num" data-target="15" data-suffix="+">0</div>
+              <div class="stat-label">Cities Delivered</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">📬 Get In Touch</p>
+        <h2 class="section-title">CONTACT <span class="hl">US</span></h2>
+        <p class="section-desc">Got questions? Want to collab? Hit us up — we're always listening.</p>
+      </div>
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div><h4>Visit Us</h4><p>MG Road, Connaught Place<br>New Delhi, India 110001</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+            <div><h4>Call Us</h4><p>+91 98765 43210</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+            <div><h4>Email Us</h4><p>hello@swagsteps.in</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+            <div><h4>Store Hours</h4><p>Mon–Sat: 10AM – 9PM<br>Sun: 11AM – 7PM</p></div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent! We\'ll get back to you soon. 🔥');">
+          <div class="form-group"><input type="text" placeholder="Your Name" required></div>
+          <div class="form-group"><input type="email" placeholder="Your Email" required></div>
+          <div class="form-group"><input type="text" placeholder="Subject"></div>
+          <div class="form-group"><textarea rows="5" placeholder="Your Message" required></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">Send Message <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">SWAG<span>STEPS</span></div>
+          <p>Born on the streets, made for legends. The boldest sneaker brand in India — designed for those who own every step.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#trending">Trending</a></li>
+            <li><a href="#new-arrivals">New Arrivals</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#about">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns &amp; Exchange</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Track Order</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Swagsteps. All Rights Reserved. Made with 🔥 in India.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart notification -->
+  <div class="cart-notification" id="cartNotification"></div>
+  <!-- Scroll to top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fas fa-chevron-up"></i></button>
+
+  <!-- ===== CHATBOT WIDGET ===== -->
+  <div class="chatbot-toggle" id="chatbotToggle" aria-label="Open Chat">
+    <i class="fas fa-comments" id="chatIcon"></i>
+    <i class="fas fa-times" id="chatCloseIcon" style="display:none;"></i>
+    <span class="chat-pulse"></span>
+  </div>
+  <div class="chatbot-popup" id="chatbotPopup">
+    <div class="chatbot-header">
+      <div class="chatbot-header-info">
+        <div class="chatbot-avatar">💬</div>
+        <div>
+          <h4>SwagSteps Support</h4>
+          <span class="chatbot-status">● Online</span>
+        </div>
+      </div>
+      <button class="chatbot-close" id="chatbotClose" aria-label="Close Chat"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="chatbot-body">
+      <iframe
+        src="https://www.chatbase.co/chatbot-iframe/FA7_J016XK-PVqMSKfjh3"
+        width="100%"
+        height="100%"
+        style="border:none; background:transparent;"
+        frameborder="0"
+        allow="microphone"
+      ></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
